@@ -1,0 +1,1 @@
+{"SnmpMgrClose":1,"SnmpMgrCtl":7,"SnmpMgrGetTrap":6,"SnmpMgrGetTrapEx":8,"SnmpMgrOidToStr":2,"SnmpMgrOpen":4,"SnmpMgrRequest":5,"SnmpMgrStrToOid":2,"SnmpMgrTrapListen":1,"serverTrapThread":1}

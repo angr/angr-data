@@ -1,0 +1,1 @@
+{"AddPortExW":4,"AddPortW":3,"ClosePort":1,"ConfigurePortW":3,"DeletePortW":3,"EndDocPort":1,"EnumPortsW":6,"InitializeMonitor":1,"InitializePrintProvidor":3,"LibMain":3,"OpenPort":2,"ReadPort":4,"StartDocPort":5,"WritePort":4}

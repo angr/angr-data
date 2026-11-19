@@ -1,0 +1,1 @@
+{"VDMBreakThread":2,"VDMDetectWOW":0,"VDMEnumProcessWOW":2,"VDMEnumTaskWOW":3,"VDMGetModuleSelector":5,"VDMGetPointer":5,"VDMGetSelectorModule":8,"VDMGetThreadContext":2,"VDMGetThreadSelectorEntry":4,"VDMGlobalFirst":6,"VDMGlobalNext":6,"VDMKillWOW":0,"VDMModuleFirst":5,"VDMModuleNext":5,"VDMProcessException":1,"VDMSetThreadContext":2}
