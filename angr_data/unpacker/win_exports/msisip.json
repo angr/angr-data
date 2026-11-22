@@ -1,1 +1,1 @@
-{"DllRegisterServer":null,"DllUnregisterServer":null,"MsiSIPCreateIndirectData":null,"MsiSIPGetSignedDataMsg":null,"MsiSIPIsMyTypeOfFile":null,"MsiSIPPutSignedDataMsg":null,"MsiSIPRemoveSignedDataMsg":null,"MsiSIPVerifyIndirectData":null}
+{"DllRegisterServer":0,"DllUnregisterServer":0,"MsiSIPCreateIndirectData":null,"MsiSIPGetSignedDataMsg":5,"MsiSIPIsMyTypeOfFile":2,"MsiSIPPutSignedDataMsg":null,"MsiSIPRemoveSignedDataMsg":null,"MsiSIPVerifyIndirectData":null}

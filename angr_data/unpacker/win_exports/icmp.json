@@ -1,1 +1,1 @@
-{"IcmpCloseHandle":null,"IcmpCreateFile":null,"IcmpParseReplies":null,"IcmpSendEcho":null,"IcmpSendEcho2":null,"do_echo_rep":null,"do_echo_req":null,"register_icmp":null}
+{"IcmpCloseHandle":1,"IcmpCreateFile":null,"IcmpParseReplies":2,"IcmpSendEcho":8,"IcmpSendEcho2":11,"do_echo_rep":null,"do_echo_req":null,"register_icmp":null}

@@ -1,1 +1,1 @@
-{"MFCreateSinkWriterFromMediaSink":3,"MFCreateSinkWriterFromURL":4,"MFCreateSourceReaderFromByteStream":3,"MFCreateSourceReaderFromMediaSource":3,"MFCreateSourceReaderFromURL":3}
+{"DllCanUnloadNow":0,"DllGetClassObject":3,"DllRegisterServer":0,"DllUnregisterServer":0,"MFCreateSinkWriterFromMediaSink":3,"MFCreateSinkWriterFromURL":4,"MFCreateSourceReaderFromByteStream":3,"MFCreateSourceReaderFromMediaSource":3,"MFCreateSourceReaderFromURL":3}
