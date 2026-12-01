@@ -1,0 +1,1 @@
+{"DavAddConnection":6,"DavCheckAndConvertHttpUrlToUncName":8,"DavDeleteConnection":1,"DavFlushFile":1,"DavGetExtendedError":4,"DavGetHTTPFromUNCPath":3,"DavGetServerPortAndPhysicalName":5,"DavGetUNCFromHTTPPath":3,"DavRemoveDummyShareFromFileName":1,"DavRemoveDummyShareFromFileNameEx":2,"UtfUrlStrToWideStr":4,"WideStrToUtfUrlStr":4}

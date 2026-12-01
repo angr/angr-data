@@ -1,0 +1,1 @@
+{"DllMain":3,"XInputEnable":1,"XInputGetBatteryInformation":3,"XInputGetCapabilities":3,"XInputGetDSoundAudioDeviceGuids":3,"XInputGetKeystroke":3,"XInputGetState":2,"XInputGetStateEx":2,"XInputSetState":2}

@@ -1,0 +1,1 @@
+{"HcsAttachLayerStorageFilter":null,"HcsDestroyLayer":null,"HcsDetachLayerStorageFilter":null,"HcsExportLayer":null,"HcsExportLegacyWritableLayer":null,"HcsFormatWritableLayerVhd":null,"HcsGetLayerVhdMountPath":null,"HcsImportLayer":null,"HcsInitializeLegacyWritableLayer":null,"HcsInitializeWritableLayer":null,"HcsSetupBaseOSLayer":null,"HcsSetupBaseOSVolume":null}

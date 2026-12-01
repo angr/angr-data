@@ -1,0 +1,1 @@
+{"D3DFree":null,"D3DMalloc":null,"D3DRealloc":null,"Direct3DCreate":3,"Direct3DCreateDevice":null,"Direct3DCreateTexture":null,"Direct3DGetSWRastZPixFmts":null,"Direct3D_HALCleanUp":2,"FlushD3DDevices":1,"FlushD3DDevices2":1,"PaletteAssociateNotify":4,"PaletteUpdateNotify":5,"SurfaceFlipNotify":1}
