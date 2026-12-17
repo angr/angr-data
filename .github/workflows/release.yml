@@ -17,7 +17,7 @@ on:
         type: boolean
         required: false
       force:
-        description: "Release even if no .json files changed since the last release"
+        description: "Release even if no data files changed since the last release"
         default: false
         type: boolean
         required: false
@@ -65,13 +65,13 @@ jobs:
             echo "Force requested; releasing."
             echo "release=true" >> "$GITHUB_OUTPUT"
           else
-            changed=$(git diff --name-only "$last_tag"..HEAD -- '*.json')
+            changed=$(git diff --name-only "$last_tag"..HEAD -- '*.json' 'angr_data/pcode/processors')
             if [ -n "$changed" ]; then
               echo "Data files changed since ${last_tag}:"
               echo "$changed"
               echo "release=true" >> "$GITHUB_OUTPUT"
             else
-              echo "No .json changes since ${last_tag}; nothing to release."
+              echo "No data file changes since ${last_tag}; nothing to release."
               echo "release=false" >> "$GITHUB_OUTPUT"
             fi
           fi
