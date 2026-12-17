@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "angr-data"
-description = "Data files (function and type prototype definitions) for angr, released as a separate package so they do not bloat every angr release"
+description = "Data files (function and type prototype definitions, SLEIGH files) for angr, released as a separate package so they do not bloat every angr release"
 license = "BSD-2-Clause AND Apache-2.0"
 license-files = ["LICENSE", "angr_data/pcode/processors/LICENSE", "angr_data/pcode/processors/NOTICE"]
 classifiers = [
