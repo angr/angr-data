@@ -2,3 +2,4 @@ include LICENSE
 include README.md
 recursive-include angr_data *.json
 include angr_data/py.typed
+graft angr_data/pcode/processors
