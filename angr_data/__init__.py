@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import os
 
-__version__ = "0.4.1"
+__version__ = "0.5.0"
 
 _BASE = os.path.dirname(os.path.realpath(__file__))
 
