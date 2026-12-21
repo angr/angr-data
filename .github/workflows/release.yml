@@ -104,13 +104,13 @@ jobs:
           ls -l dist
 
       - name: Publish to PyPI
-        if: steps.check.outputs.release == 'true' && inputs.dry_run == false
+        if: steps.check.outputs.release == 'true' && github.event_name == 'workflow_dispatch' && inputs.dry_run == false
         uses: pypa/gh-action-pypi-publish@cef221092ed1bacb1cc03d23a2d87d1d172e277b # v1.14.0
         with:
           verbose: true
 
       - name: Tag release
-        if: steps.check.outputs.release == 'true' && inputs.dry_run == false
+        if: steps.check.outputs.release == 'true' && github.event_name == 'workflow_dispatch' && inputs.dry_run == false
         run: |
           tag="v${{ steps.ver.outputs.version }}"
           if [ "${{ steps.ver.outputs.manual }}" == "true" ]; then
@@ -124,7 +124,7 @@ jobs:
           git push origin "$tag"
 
       - name: Bump minor version on ${{ github.ref_name }}
-        if: steps.check.outputs.release == 'true' && inputs.dry_run == false && steps.ver.outputs.manual != 'true'
+        if: steps.check.outputs.release == 'true' && github.event_name == 'workflow_dispatch' && inputs.dry_run == false && steps.ver.outputs.manual != 'true'
         run: |
           pip install packaging
           cur="${{ steps.ver.outputs.version }}"
